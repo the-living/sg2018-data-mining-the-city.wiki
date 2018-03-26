@@ -11,7 +11,8 @@ Scripts are written for Python 2.7
 + [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) *optional, but recommended*
 + [numpy](http://www.numpy.org/)
 + [piexif](http://piexif.readthedocs.io/en/latest/functions.html) *for reading/writing EXIF data*
-+ [fitparse](https://github.com/dtcooper/python-fitparse) // *for reading Garmin FIT data*
++ [fitparse](https://github.com/dtcooper/python-fitparse) *for reading Garmin FIT data*
++ [utm](https://pypi.python.org/pypi/utm) *for converting lat/long coordinates to UTM projection
 
 ### Additional Software
 + [Garmin VIRB Edit](https://buy.garmin.com/en-US/US/p/573412) *for extracting FIT data for video & stitching 360° videos [Windows/MacOS only]*
