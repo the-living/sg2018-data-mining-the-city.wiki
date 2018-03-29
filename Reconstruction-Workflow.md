@@ -14,15 +14,18 @@ The 4-channel audio from the camera is saved to both the front and back MP4s, so
 ```shell
 $ cd /path/to/videos
 ```
+
     + Use ```ffmpeg``` to extract the audio as an AAC file. The ```-i``` flag points to the source video, the ```-vn``` flag ignores the video track, and the ```-acodec copy``` flag copies the audio track as-is from the file.
 ```shell
 $ ffmpeg -i /path/to/video.MP4 -vn -acodec copy /path/to/video.MP4.audio.aac
 ```
+
     + Use ```ffmpeg``` to extract a frame from each RAW MP4. Since we'll be using Photoshop to create the mask, pick a time in the video where the helmet is clearly visible. The ```-ss``` flag indicates the timestamp to grab, the ```-vframes 1``` flag indicates we only want one frame, and the ```-q:v 2``` flag indicates the quality of the saved image (1 is highest).
 ```shell
 $ ffmpeg -ss 00:0X:XX -i /path/to/video_front.MP4 -vframes 1 -q:v 2 out_front.jpg
 $ ffmpeg -ss 00:0X:XX -i /path/to/video_back.MP4 -vframes 1 -q:v 2 out_back.jpg
 ```
+
 3. Create JSON file for Reconstruction Settings
 Follow the template below to make sure all fields have the proper names. Our reconstruction script will use these files to find the source files, scripts, and generate the output at the correct location.
 ```json
@@ -56,6 +59,7 @@ Follow the template below to make sure all fields have the proper names. Our rec
     "SIFT_DIR": "sift_output"
 }
 ```
+
     + _Identification Settings_
     It is recommended to keep ```VERBOSE``` set to ```true``` for diagnostics purposes. Leave the ```COMPLETE``` and ```COMPLETE_TIME``` as-is -- the script will update these after the reconstruction finishes (and use them to ignore any completed reconstructions if the script is restarted).
 ```json
