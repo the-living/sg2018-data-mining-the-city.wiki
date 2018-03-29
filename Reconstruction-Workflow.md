@@ -1,5 +1,5 @@
 # Reconstruction Workflow
-### 1. Copy Data from SD Card
+1. Copy Data from SD Card
 First we need to copy the raw video & data files from the camera. This is completed in two steps to save the raw footage, and then save the stitched 360 video via __VIRB Edit__ which provides us with a data file clipped to the video duration. If you don't plan to use the 360 video, select the lowest quality settings (4K & Low Quality) to speed up the stitching process.
 *__VIRB Edit__ only works on Windows or Mac, so this step will need to happen on a separate machine from the reconstruction.*
     + Copy front & back RAW Fisheye MP4 files to local directory
@@ -8,7 +8,7 @@ First we need to copy the raw video & data files from the camera. This is comple
     + Click to select desired clip(s), choose desired settings, and click ```Import```.
     + Once the clip is finished processing, find it in __VIRB Edit__'s ```Media Library```, right click on the file and select ```Export G-Metrix```. Select the folder you saved the two raw MP4s as the output directory. This will save out the _.fit_ file which contains the HR sensor and GPS data.
 
-### 2. Extract Audio track & frame grabs from RAW MP4
+2. Extract Audio track & frame grabs from RAW MP4
 The 4-channel audio from the camera is saved to both the front and back MP4s, so you only need to extract it from one video. The frame grabs from each video will be used to create the mask template.
     + Navigate to the folder containing the RAW videos
 ```shell
@@ -23,7 +23,7 @@ $ ffmpeg -i /path/to/video.MP4 -vn -acodec copy /path/to/video.MP4.audio.aac
 $ ffmpeg -ss 00:0X:XX -i /path/to/video_front.MP4 -vframes 1 -q:v 2 out_front.jpg
 $ ffmpeg -ss 00:0X:XX -i /path/to/video_back.MP4 -vframes 1 -q:v 2 out_back.jpg
 ```
-### 3. Create JSON file for Reconstruction Settings
+3. Create JSON file for Reconstruction Settings
 Follow the template below to make sure all fields have the proper names. Our reconstruction script will use these files to find the source files, scripts, and generate the output at the correct location.
 ```json
 {
@@ -104,7 +104,7 @@ The ```IMAGE_SCALE``` setting allows you to rescale frames from their original r
     "SIFT_DIR": "sift_output"
 }
 ```
-### 4. Run reconstruction script
+4. Run reconstruction script
 The reconstruction script reads the JSON of reconstructions, and builds them one by one. Once a reconstruction is complete, it will record the elapsed time and completion flag to the JSON and resave.
 ```shell
 $ python /path/to/scripts/multi-reconstruct.py -v -i schedule.json
