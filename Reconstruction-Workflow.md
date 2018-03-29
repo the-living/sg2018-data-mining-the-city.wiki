@@ -15,12 +15,12 @@ The 4-channel audio from the camera is saved to both the front and back MP4s, so
 $ cd /path/to/videos
 ```
 
-    + Use ```ffmpeg``` to extract the audio as an AAC file. The ```-i``` flag points to the source video, the ```-vn``` flag ignores the video track, and the ```-acodec copy``` flag copies the audio track as-is from the file.
++ Use ```ffmpeg``` to extract the audio as an AAC file. The ```-i``` flag points to the source video, the ```-vn``` flag ignores the video track, and the ```-acodec copy``` flag copies the audio track as-is from the file.
 ```shell
 $ ffmpeg -i /path/to/video.MP4 -vn -acodec copy /path/to/video.MP4.audio.aac
 ```
 
-    + Use ```ffmpeg``` to extract a frame from each RAW MP4. Since we'll be using Photoshop to create the mask, pick a time in the video where the helmet is clearly visible. The ```-ss``` flag indicates the timestamp to grab, the ```-vframes 1``` flag indicates we only want one frame, and the ```-q:v 2``` flag indicates the quality of the saved image (1 is highest).
++ Use ```ffmpeg``` to extract a frame from each RAW MP4. Since we'll be using Photoshop to create the mask, pick a time in the video where the helmet is clearly visible. The ```-ss``` flag indicates the timestamp to grab, the ```-vframes 1``` flag indicates we only want one frame, and the ```-q:v 2``` flag indicates the quality of the saved image (1 is highest).
 ```shell
 $ ffmpeg -ss 00:0X:XX -i /path/to/video_front.MP4 -vframes 1 -q:v 2 out_front.jpg
 $ ffmpeg -ss 00:0X:XX -i /path/to/video_back.MP4 -vframes 1 -q:v 2 out_back.jpg
@@ -60,7 +60,7 @@ Follow the template below to make sure all fields have the proper names. Our rec
 }
 ```
 
-    + _Identification Settings_
++ _Identification Settings_
     It is recommended to keep ```VERBOSE``` set to ```true``` for diagnostics purposes. Leave the ```COMPLETE``` and ```COMPLETE_TIME``` as-is -- the script will update these after the reconstruction finishes (and use them to ignore any completed reconstructions if the script is restarted).
 ```json
 {
@@ -70,7 +70,7 @@ Follow the template below to make sure all fields have the proper names. Our rec
     "VERBOSE": true
 }
 ```
-    + _Working Settings_
++ _Working Settings_
     Enabling ```SKIP_LOAD``` will skip the extraction of frames from the video (assuming frames have already been extracted to the "images" folder). Enabling ```SKIP_RECONSTRUCT``` will skip the reconstruction process. Make sure to choose a unique name for ```WORK_DIR``` so you don't overwrite another reconstruction.
 ```json
 {
@@ -80,7 +80,7 @@ Follow the template below to make sure all fields have the proper names. Our rec
     "SKIP_RECONSTRUCT": false,
 }
 ```
-    + _Input File Settings_
++ _Input File Settings_
     The ```TIME_START``` , ```TIME_END```, and ```TIME_INTERVAL``` settings indicate the start time and end time (in seconds) and extraction frequency (every x seconds) for the frames to be extracted from the video. ```EXIF_REF``` points to an example still image from the camera to copy the intrinsic camera parameters. ```FIT_REF``` points to the _.fit_ file containing the sensor data that corresponds with the selected videos.
 ```json
 {
@@ -94,7 +94,7 @@ Follow the template below to make sure all fields have the proper names. Our rec
     "FIT_REF": "path/to/fit_file.fit"
 }
 ```
-    + _Output Image Settings_
++ _Output Image Settings_
     The ```IMAGE_SCALE``` setting allows you to rescale frames from their original resolution -- using a smaller scale (eg. 0.5) will speed up the reconstruction, but may result in less features & points in the output reconstruction. ```PROCESS_SIFT``` enables the extraction of [SIFT features](https://docs.opencv.org/3.3.0/da/df5/tutorial_py_sift_intro.html) using OpenCV with masking to eliminate feature detection in static areas (eg. the helmet) that may impact the quality of the reconstruction. ```FRONT_MASK``` and ```BACK_MASK``` point to B&W masks for the SIFT extraction process. ```SAVE_SIFT``` and ```SIFT_DIR``` enable saving of labeled images showing the detected SIFT features (not used in the reconstruction -- for visualization only).
 ```json
 {
