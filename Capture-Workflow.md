@@ -1,7 +1,7 @@
 # Capture Workflow & Pre-processing
 
 Contents:
-1. [Equipment setup & Capture](#equipment-setup-&-capture)
+1. [Equipment setup & Capture](#equipment-setup-and-capture)
 2. [Getting the data](#getting-the-data)
 3. [Prep for reconstruction](#preparing-data-for-reconstruction)
 
@@ -12,7 +12,7 @@ Optional software:
 + [FFMPEG](https://www.ffmpeg.org) : for extracting audio files
 + Python + [fitparse](https://github.com/dtcooper/python-fitparse) : for extracting full sensor FIT sensor data
 ---
-## Equipment Setup & Capture
+## Equipment Setup and Capture
 The key components of our capture devices are:
 + [__Garmin VIRB 360 Camera__](https://buy.garmin.com/en-US/US/p/562010)
    - 360 Video
