@@ -7,4 +7,4 @@ This guide will be structured around the three main workflows involved in the wo
 
 Because the reconstruction process requires a fairly robust hardware setup to work efficiently with large datasets, we will be processing the reconstructions steps on a pre-setup remote PC. However, we have also provided instructions for you to set up a the required software on your own system for experimentation beyond the workshop.
 
-[Instructions for Setting Up Workflow on Linux](Build-on-Linux-[Ubuntu-16.04].md)
+[Instructions for Setting Up Workflow on Linux](Build-on-Linux-[Ubuntu-16.04])
