@@ -1,4 +1,4 @@
-### Workshop Workflows
+### SG2018 Workshop
 1. [__Data Capture__](Capture-Workflow)
    + [Equipment Setup](Capture-Workflow#equipment-setup-and-capture)
    + [Getting the Data](Capture-Workflow#getting-the-data)
