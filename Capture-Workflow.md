@@ -72,4 +72,12 @@ The script will extract all messages from the FIT file, and generate separate JS
 
 ---
 ## Preparing Data for Reconstruction
-[IN PROGRESS]
+Source files should be placed in a folder with the following structure:
+```
+your_reconstruction/
+-- inputs/
+---- your_360_video.mp4
+---- your_fit_file.fit
+---- clip_times.txt
+```
+Note the start & end times (in seconds) you'd like to reconstruct in the ```clip_times.txt``` file.
