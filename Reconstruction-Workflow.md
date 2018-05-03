@@ -37,9 +37,9 @@ This step produces a sparse point-cloud model and camera poses using _Structure-
 ## Post-Processing Sparse Models
 The sparse reconstruction process generates three files in the ```sparse``` folder:
 ```
-model directory
--- sparse
----- 0
+model_directory/
+-- sparse/
+---- 0/
 ------ cameras.bin
 ------ images.bin
 ------ points3d.bin
