@@ -4,9 +4,9 @@
    + [Getting the Data](Capture-Workflow#getting-the-data)
    + [Data Prep](Capture-Workflow#preparing-data-for-reconstruction)
 2. [__Reconstruction__](Reconstruction-Workflow)
-    + [Sparse Reconstruction](Reconstruction-Workflow#sparse-reconstruction-[automatic])
+    + [Sparse Reconstruction](Reconstruction-Workflow#sparse-reconstruction-automatic)
     + [Sparse Post-Processing](Reconstruction-Workflow#post-processing-sparse-models)
-    + [Dense Reconstruction](Reconstruction-Workflow#dense-reconstruction-[automatic])
+    + [Dense Reconstruction](Reconstruction-Workflow#dense-reconstruction-automatic)
 3. [__Visualization__](Visualization-Workflow)
 
 ---
