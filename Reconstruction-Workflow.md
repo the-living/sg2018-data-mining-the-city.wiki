@@ -17,7 +17,7 @@ Required software:
 ---
 
 ## Sparse Reconstruction [Automatic]
-This step produces a sparse point-cloud model and camera poses using _Structure-from-Motion_ algorithms. The automated script ```scripts\process_video.py``` handles the following steps:
+This step produces a sparse point-cloud model and camera poses using _Structure-from-Motion_ algorithms.```scripts\process_video.py``` handles the following steps -- settings for the work directory path, input source video file, and input source FIT file are found at the top of the script.
 
 1. __Extract images stills and data points from 360 video and FIT file__
    - From each timestamp of the video, the script generates 4 perspective projections along the cardinal directions (in our naming convention, __N__ corresponds with front-facing)
