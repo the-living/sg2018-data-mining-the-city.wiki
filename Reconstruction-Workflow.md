@@ -54,6 +54,9 @@ The standard output are fast-loading Binary files, but we can also generate TXT 
 This exports a .ply model of the sparse 3D points that can be imported into Unity and other 3D modelling software.
 Use ```File / Export model as...```, select the directory and name the model ```my_sparse_model.ply```, select ```PLY``` as the output format, and save.
 
+4. __Generate Camera Tracks CSV__
+[In-progress]
+
 ---
 
 ## Dense Reconstruction [Automatic]
