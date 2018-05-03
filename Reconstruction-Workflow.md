@@ -1,8 +1,8 @@
 # Reconstruction Workflow
 Contents:
-1. [Sparse Reconstruction](#sparse-reconstruction-[automatic])
+1. [Sparse Reconstruction](#sparse-reconstruction-automatic)
 2. [Post-Processing Sparse Models](#post-processing-sparse-models)
-3. [Dense Reconstruction](#dense-reconstruction-[automatic])
+3. [Dense Reconstruction](#dense-reconstruction-automatic)
 
 Required software:
 + [COLMAP](https://github.com/colmap/colmap)
