@@ -5,6 +5,7 @@ Contents:
 3. [Importing New Data](#importing-new-data)
 4. [VR Visualization](#vr-visualization)
 5. [Build Project](#build-project)
+6. [Reference Scripts](#reference-scripts)
 
 Required software:
 + [Unity 3D](https://unity3d.com/)
@@ -18,4 +19,28 @@ Unity 3D is a game engine we will be using to visualize our point cloud geometry
 ---
 
 ## Unity Editor Overview
-Please review this Unity video to get a quick overview of the Unity Editor user interface: [Video Link](https://unity3d.com/learn/tutorials/topics/interface-essentials/interface-overview)
+Please review this [Unity video tutorial](https://unity3d.com/learn/tutorials/topics/interface-essentials/interface-overview) to get a quick overview of the Unity Editor user interface.
+
+---
+
+## Template File Overview
+Download the template file here. Extract the template file into your working directory. This will be where your Unity file will be located. Load the template file into Unity by opening your Unity project directory.
+
+
+---
+
+## Importing New Data
+Download the template file here. Extract the template file into your working directory. This will be where your Unity file will be located. Load the template file into Unity by opening your Unity project directory.
+
+---
+
+## VR Visualization
+In order to test the Unity file in VR, we will need enable XR support in Unity:
+1. Find the Unity project settings located under the menu: _Edit -> Project Settings -> Player_
+2. The _Project Settings_ will appear in the _Inspector Tab_
+3. Make sure the box is checked next to _XR support_
+4. Save your project and close Unity
+
+You can now plug in your HTC Vive headset. Make sure SteamVR is detecting the headset and that there is an image on the headset display. Restart Unity and load your project. Press the play button and you should be able to view your project in VR using the Vive headset.
+
+[in-progress]
