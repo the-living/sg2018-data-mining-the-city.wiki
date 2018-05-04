@@ -14,7 +14,7 @@ Required software:
 + [Steam / SteamVR](https://store.steampowered.com/)
 + [HTC Vive Setup](https://www.vive.com/us/setup/vive/)
 
-Unity 3D is a game engine we will be using to visualize our point cloud geometry, 360 video, and other data within a single development environment. We will leverage Unity as a fast and flexible framework for creating interactive, VR-compatible 3d applications with scripting in C#. Our workshop has already prepared the necessary Unity template file for each group to import their own unique data set. As such, we will not go over the initial setup and preparation of this template. Those interested in scripting and Unity development can refer to the existing Unity documentation as well as a list of reference scripts we used in our process.
+Unity 3D is a game engine we will be using to visualize our point cloud geometry, 360 video, and other data within a single development environment. We will leverage Unity as a fast and flexible framework for creating interactive, VR-compatible 3d applications with scripting in C#. Our workshop has already prepared the necessary Unity template file for each group to import their own unique data set. As such, we will not go over the initial setup and preparation of this template file. Those interested in scripting and Unity development can refer to the existing Unity documentation as well as a list of reference scripts we used in our process.
 
 ---
 
