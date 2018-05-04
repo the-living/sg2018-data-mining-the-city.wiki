@@ -14,7 +14,7 @@ Required software:
 + [Steam / SteamVR](https://store.steampowered.com/)
 + [HTC Vive Setup](https://www.vive.com/us/setup/vive/)
 
-Unity 3D is a game engine we will be using to visualize our point cloud geometry, 360 video, and other data within a single development environment. We will leverage Unity as a fast and flexible framework for creating interactive, VR-compatible 3d applications with scripting in C#. Our workshop has already prepared the necessary Unity template file for each group to import their own unique data set. As such, we will not go over the initial setup and preparation of this template file. Those interested in scripting and Unity development can refer to the existing Unity documentation as well as a list of reference scripts we used in our process.
+Unity 3D is a game engine we will be using to visualize our point cloud geometry, 360 video, and other data within a single development environment. We will leverage Unity as a fast and flexible framework for creating interactive, VR-compatible 3d applications with scripting in C#. Our workshop has already prepared the necessary Unity template file for each group to import their own unique data set. As such, we will not go over the initial setup and preparation of this template file. Those interested in scripting and Unity development can refer to the existing Unity documentation as well as a list of reference scripts we used.
 
 ---
 
@@ -24,13 +24,22 @@ Please review this [Unity video tutorial](https://unity3d.com/learn/tutorials/to
 ---
 
 ## Template File Overview
-Download the template file here. Extract the template file into your working directory. This will be where your Unity file will be located. Load the template file into Unity by opening your Unity project directory.
+Download the template file here. Extract the template file into your working directory. This will be where your Unity file will be located. Load the template file into Unity by opening your Unity project directory. After the project is loaded press the Play button located in the top center of the Unity Editor to preview the project. Here are the existing key bindings:
+
+- Rotate Camera - _hold Right Mouse Button down and move mouse_
+- Move Camera - _press W to move forward, A to move left, S to move back, D to move right_
+- Move To Beginning Of Path - _press 1_
+- Play / Pause Path - _press Space to toggle between Play and Paused_
 
 
 ---
 
 ## Importing New Data
-Download the template file here. Extract the template file into your working directory. This will be where your Unity file will be located. Load the template file into Unity by opening your Unity project directory.
+There are four base files that each group will have at the end of the data gathering phase:
+- sparse.ply _- sparse point cloud reconstruction_
+- dense.ply _- dense point cloud reconstruction_
+- 360.mp4 _- 360 video capture footage_
+- camera_tracks.csv _- camera position and rotation_
 
 ---
 
