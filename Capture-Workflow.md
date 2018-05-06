@@ -7,8 +7,6 @@ Contents:
 
 Required software:
 + [Garmin VIRB Edit](https://buy.garmin.com/en-US/US/p/573412)
-
-Optional software:
 + [FFMPEG](https://www.ffmpeg.org) : for extracting audio files
 + Python + [fitparse](https://github.com/dtcooper/python-fitparse) : for extracting full sensor FIT sensor data
 ---
