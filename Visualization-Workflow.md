@@ -24,7 +24,7 @@ Please review this [Unity video tutorial](https://unity3d.com/learn/tutorials/to
 ---
 
 ## Template File Overview
-Download the template file here. Extract the template file into your working directory. This will be where your Unity file will be located. Load the template file into Unity by opening your Unity project directory. After the project is loaded press the _Play _button located in the top center of the Unity Editor to preview the project. Here are the existing key bindings:
+Download the template file here. Extract the template file into your working directory. This will be where your Unity file will be located. Load the template file into Unity by opening your Unity project directory. After the project is loaded press the _Play_ button located in the top center of the Unity Editor to preview the project. Here are the existing key bindings:
 
 - Rotate Camera - _hold Right Mouse Button down and move mouse_
 - Move Camera - _press W to move forward, A to move left, S to move back, D to move right_
@@ -37,22 +37,59 @@ Download the template file here. Extract the template file into your working dir
 - Play 360 Video - _press B_
 - Hide 360 Video - _press V_
 
-Press the _Play _button again to exit out of the game preview mode. Please find the _Hierarchy_ tab in the Unity Editor. We will now review the six objects in this list. Click on each object to see them highlighted in the Scene window as well as revealing their properties in the Inspector tab:
+Press the _Play_ button again to exit out of the game preview mode. Please find the _Hierarchy_ tab in the Unity Editor. We will now review the six objects in this list. Click on each object to see them highlighted in the _Scene_ window as well as revealing their properties in the _Inspector_ tab:
 
 - PointCloud - _point cloud reconstruction geometry object; takes .ply files as input mesh geometry_
 - CameraPath - _camera path object; controls CameraRig position and takes as input camera_track.csv_
 - CameraRig - _empty game object; parent of MainCamera, allows CameraPath to override viewer position in VR_
    - MainCamera - _camera object; main camera in scene, draws Skybox_
-- 360Video - _video player object; source video will be played as Skybox texture_
+- 360Video - _video player object; source video will be played as Skybox material texture_
+- Control - _empty game object; contains SwitchCamera and FlyCamera script components_
+
+Please find the _Project_ tab in the Unity Editor. We will now review the folders and files in this list. Click on each object to reveal their properties in the _Inspector_ tab:
+
+- Data - _folder for all required data files_
+   - fused1.ply - _point cloud file_
+   - 02_360.mp4 - _360 video footage file_
+   - camera_track.csv - _camera path and direction file_
+- Materials - _folder for all material and texture files_
+   - DepthGrayscale - _depth map material_
+   - DepthGrayscale - _depth map shader_
+   - rTexture - _render texture for Skybox 360 video material_
+   - skybox1 - _material for Skybox 360 video_
+   - skybox2 - _material for default Skybox_
+- Pcx - _folder for point cloud importer asset package (includes materials and scripts)_
+- Scenes - _folder for all scenes in project_
+   - SGTemplate - _current scene_
+- Scripts - _folder for all user created scripts_
+   - CPC_CameraPathSG - _script for generating and animated camera path_
+   - FlyCamera - _script for free camera control_
+   - PostProcessDepthGrayscale - _script for depth map shader_
+   - SwitchCamera - _script for camera mode toggling_
+   - ToggleSkybox - _script to toggle Skybox 360 video_
 
 ---
 
 ## Importing New Data
-There are four base files that each group will have at the end of the data gathering and reconstruction phase:
-- sparse.ply _- sparse point cloud reconstruction_
-- dense.ply _- dense point cloud reconstruction_
-- 360.mp4 _- 360 video capture footage_
-- camera_tracks.csv _- camera position and rotation_
+There are four unique base files that each group will have at the end of the data gathering and reconstruction phase (note your file names might be different):
+- sparse.ply - _sparse point cloud reconstruction_
+- dense.ply - _dense point cloud reconstruction_
+- 360.mp4 - _360 video capture footage_
+- camera_tracks.csv - _camera position and rotation_
+
+These four files should be imported into your Unity project's _Data _folder. Do this by right-clicking the _Data_ folder and selecting _Import New Asset_. After you have imported these new assets:
+
+- To place the **.ply** file in the scene, click and drag your .ply file from the _Project_ tab into the _Hierarchy_ tab
+   - rename this object in the _Hierarchy_ tab to "PointCloud"
+   - set the object's _Transform_ in the _Inspector_ tab to: Position 0,0,0 / Rotation 0,0,0 / Scale 30,-30,30
+- To place the **.mp4** file in the scene, click on the existing _360Video_ object in the _Hierarchy_ tab
+   - click on the small circular icon next to the _Video Clip_ field in the _Video Player_ component in the _Inspector_ tab
+   - select your new .mp4 file from the pop-up window
+   - select the _rTexture_ file in the _Materials_ folder in your _Project_ tab
+       - make sure the _size_ field in the _Inspector_ is the same resolution as your .mp4 file
+- To place the **.csv** file in the scene, click on the existing _CameraPath_ object in the _Hierarchy_ tab
+   - click on the small circular icon next to the _Camera Poses_ field in the CPC_Camera Path SG (Script)_ component in the _Inspector_tab
+   - select your new .csv file from the pop-up window
 
 ---
 
@@ -71,5 +108,20 @@ You can now plug in your HTC Vive headset. Make sure SteamVR is detecting the he
 To share your project outside of the Unity Editor, you will need to create an executable build of your project. To do this, go to _File -> Build Settings_. You will be presented a list of platforms to build your project to. Select the _PC, Mac & Linux Standalone_ option and click the Build button. After you create a folder and name your executable, your project .exe along with all the necessary support files will be generated within that folder. Double-click the .exe file to run your project.
 
 You can further customize your build by clicking the _Player Settings_ in the same _Build Settings_ window. The _Player Settings_ tab will appear in the Unity Inspector tab, allowing to change settings such as Resolution, Icon, Splash Image, and VR Settings.
+
+---
+
+## Reference Scripts
+
+We would like to thank and attribute the following open source scripts and their developers:
+- Point Cloud Importer:
+[https://github.com/keijiro/Pcx](https://github.com/keijiro/Pcx), Unity Package:
+[https://github.com/keijiro/Pcx/releases](https://github.com/keijiro/Pcx/releases)
+- Camera Path Creator:
+[https://assetstore.unity.com/packages/tools/camera/camera-path-creator-84074](https://assetstore.unity.com/packages/tools/camera/camera-path-creator-84074)
+- Fly Camera:
+[https://forum.unity.com/threads/fly-cam-simple-cam-script.67042/](https://forum.unity.com/threads/fly-cam-simple-cam-script.67042/)
+- Depth Shader:
+[http://williamchyr.com/tag/depth-texture/](http://williamchyr.com/tag/depth-texture/)
 
 [in-progress]
