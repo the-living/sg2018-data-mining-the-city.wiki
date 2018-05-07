@@ -24,7 +24,7 @@ Please review this [Unity video tutorial](https://unity3d.com/learn/tutorials/to
 ---
 
 ## Template File Overview
-Download the template file here. Extract the template file into your working directory. This will be where your Unity file will be located. Load the template file into Unity by opening your Unity project directory. After the project is loaded press the Play button located in the top center of the Unity Editor to preview the project. Here are the existing key bindings:
+Download the template file here. Extract the template file into your working directory. This will be where your Unity file will be located. Load the template file into Unity by opening your Unity project directory. After the project is loaded press the _Play _button located in the top center of the Unity Editor to preview the project. Here are the existing key bindings:
 
 - Rotate Camera - _hold Right Mouse Button down and move mouse_
 - Move Camera - _press W to move forward, A to move left, S to move back, D to move right_
@@ -32,11 +32,23 @@ Download the template file here. Extract the template file into your working dir
 - Move To Beginning Of Path - _press 1_
 - Play / Pause Path - _press Space to toggle between Play and Paused modes_
 - Lock / Unlock Movement & Rotation - _press R to toggle between Lock and Unlock modes_
+- Point Cloud Depth Map Shader - _press Z_
+- Point Cloud RGB Shader - _press X_
+- Play 360 Video - _press B_
+- Hide 360 Video - _press V_
+
+Press the _Play _button again to exit out of the game preview mode. Please find the _Hierarchy_ tab in the Unity Editor. We will now review the six objects in this list. Click on each object to see them highlighted in the Scene window as well as revealing their properties in the Inspector tab:
+
+- PointCloud - _point cloud reconstruction geometry object; takes .ply files as input mesh geometry_
+- CameraPath - _camera path object; controls CameraRig position and takes as input camera_track.csv_
+- CameraRig - _empty game object; parent of MainCamera, allows CameraPath to override viewer position in VR_
+   - MainCamera - _camera object; main camera in scene, draws Skybox_
+- 360Video - _video player object; source video will be played as Skybox texture_
 
 ---
 
 ## Importing New Data
-There are four base files that each group will have at the end of the data gathering phase:
+There are four base files that each group will have at the end of the data gathering and reconstruction phase:
 - sparse.ply _- sparse point cloud reconstruction_
 - dense.ply _- dense point cloud reconstruction_
 - 360.mp4 _- 360 video capture footage_
