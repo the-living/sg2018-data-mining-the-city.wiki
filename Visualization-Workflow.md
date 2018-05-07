@@ -28,9 +28,10 @@ Download the template file here. Extract the template file into your working dir
 
 - Rotate Camera - _hold Right Mouse Button down and move mouse_
 - Move Camera - _press W to move forward, A to move left, S to move back, D to move right_
+- Move Camera Fast - _hold Shift + W, A, S, D_
 - Move To Beginning Of Path - _press 1_
-- Play / Pause Path - _press Space to toggle between Play and Paused_
-
+- Play / Pause Path - _press Space to toggle between Play and Paused modes_
+- Lock / Unlock Movement & Rotation - _press R to toggle between Lock and Unlock modes_
 
 ---
 
@@ -51,5 +52,12 @@ In order to test the Unity file in VR, we will need enable XR support in Unity:
 4. Save your project and close Unity
 
 You can now plug in your HTC Vive headset. Make sure SteamVR is detecting the headset and that there is an image on the headset display. Restart Unity and load your project. Press the play button and you should be able to view your project in VR using the Vive headset.
+
+---
+
+## Build Project
+To share your project outside of the Unity Editor, you will need to create an executable build of your project. To do this, go to _File -> Build Settings_. You will be presented a list of platforms to build your project to. Select the _PC, Mac & Linux Standalone_ option and click the Build button. After you create a folder and name your executable, your project .exe along with all the necessary support files will be generated within that folder. Double-click the .exe file to run your project.
+
+You can further customize your build by clicking the _Player Settings_ in the same _Build Settings_ window. The _Player Settings_ tab will appear in the Unity Inspector tab, allowing to change settings such as Resolution, Icon, Splash Image, and VR Settings.
 
 [in-progress]
