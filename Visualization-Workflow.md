@@ -43,7 +43,7 @@ Press the _Play_ button again to exit out of the game preview mode. Please find 
 - CameraPath - _camera path object; controls CameraRig position and takes as input camera_track.csv_
 - CameraRig - _empty game object; parent of MainCamera, allows CameraPath to override viewer position in VR_
    - MainCamera - _camera object; main camera in scene, draws Skybox_
-- 360Video - _video player object; source video will be played as Skybox material texture_
+- 360Video - _video player object; source .mp4 video will be played as Skybox material texture_
 - Control - _empty game object; contains SwitchCamera and FlyCamera script components_
 
 Please find the _Project_ tab in the Unity Editor. We will now review the folders and files in this list. Click on each object to reveal their properties in the _Inspector_ tab:
