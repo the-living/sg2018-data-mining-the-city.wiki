@@ -76,9 +76,10 @@ There are three unique base files that each group will have at the end of the da
 - 360.mp4 - _360 video capture footage_
 - camera_tracks.csv - _camera position and rotation_
 
-These three files should be imported into your Unity project's _Data _folder. Do this by right-clicking the _Data_ folder and selecting _Import New Asset_. After you have imported these new assets:
+These three files should be imported into your Unity project's _Data_ folder. Do this by right-clicking the _Data_ folder and selecting _Import New Asset_. After you have imported these new assets:
 
 - To place the **.ply** file in the scene, click and drag your .ply file from the _Project_ tab into the _Hierarchy_ tab
+   - you should see the object appear in the _Scene_ window
    - rename this object in the _Hierarchy_ tab to "PointCloud"
    - set the object's _Transform_ in the _Inspector_ tab to: Position 0,0,0 / Rotation 0,0,0 / Scale 30,-30,30
 - To place the **.mp4** file in the scene, click on the existing _360Video_ object in the _Hierarchy_ tab
