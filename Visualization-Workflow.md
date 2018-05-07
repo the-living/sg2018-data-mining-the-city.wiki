@@ -71,13 +71,12 @@ Please find the _Project_ tab in the Unity Editor. We will now review the folder
 ---
 
 ## Importing New Data
-There are four unique base files that each group will have at the end of the data gathering and reconstruction phase (note your file names might be different):
-- sparse.ply - _sparse point cloud reconstruction_
-- dense.ply - _dense point cloud reconstruction_
+There are three unique base files that each group will have at the end of the data gathering and reconstruction phase (note your file names might be different):
+- fused.ply - _dense point cloud reconstruction_
 - 360.mp4 - _360 video capture footage_
 - camera_tracks.csv - _camera position and rotation_
 
-These four files should be imported into your Unity project's _Data _folder. Do this by right-clicking the _Data_ folder and selecting _Import New Asset_. After you have imported these new assets:
+These three files should be imported into your Unity project's _Data _folder. Do this by right-clicking the _Data_ folder and selecting _Import New Asset_. After you have imported these new assets:
 
 - To place the **.ply** file in the scene, click and drag your .ply file from the _Project_ tab into the _Hierarchy_ tab
    - rename this object in the _Hierarchy_ tab to "PointCloud"
