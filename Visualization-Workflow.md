@@ -88,7 +88,7 @@ These four files should be imported into your Unity project's _Data _folder. Do 
    - select the _rTexture_ file in the _Materials_ folder in your _Project_ tab
        - make sure the _size_ field in the _Inspector_ is the same resolution as your .mp4 file
 - To place the **.csv** file in the scene, click on the existing _CameraPath_ object in the _Hierarchy_ tab
-   - click on the small circular icon next to the _Camera Poses_ field in the CPC_Camera Path SG (Script)_ component in the _Inspector_tab
+   - click on the small circular icon next to the _Camera Poses_ field in the _CPC_Camera Path SG (Script)_ component in the _Inspector_ tab
    - select your new .csv file from the pop-up window
 
 ---
