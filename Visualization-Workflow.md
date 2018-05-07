@@ -24,7 +24,9 @@ Please review this [Unity video tutorial](https://unity3d.com/learn/tutorials/to
 ---
 
 ## Template File Overview
-Download the template file here. Extract the template file into your working directory. This will be where your Unity file will be located. Load the template file into Unity by opening your Unity project directory. After the project is loaded press the _Play_ button located in the top center of the Unity Editor to preview the project. Here are the existing key bindings:
+Download the template file here (link to be added). Extract the template file into your working directory. This will be where your Unity file will be located. 
+
+Open Unity and click the _Open_ icon located near the top right side of the window. Select the _SGTemplate_ folder you extracted. The project should load into the Unity Editor. This might take some time as it is importing in all the template assets. If the scene is blank, or if the scene is named _Untitled Scene_ go to _File -> Open Scene_, navigate to the _Scenes_ folder and select _SGTemplate_ to open. After the scene is loaded press the _Play_ button located in the top center of the Unity Editor to preview the project. Here are the existing key bindings:
 
 - Rotate Camera - _hold Right Mouse Button down and move mouse_
 - Move Camera - _press W to move forward, A to move left, S to move back, D to move right_
