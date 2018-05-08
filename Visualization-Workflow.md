@@ -24,7 +24,7 @@ Please review this [Unity video tutorial](https://unity3d.com/learn/tutorials/to
 ---
 
 ## Template File Overview
-Download the template file [here](https://theliving.box.com/s/7gvg7x6pd0a8djg9quu9xcc8yznoqcvu). Extract the template file into your working directory. This will be where your Unity file will be located. 
+Download the template file [here](https://theliving.box.com/s/jdrqzezuulu0ppcvvi2ddmdt8u7c8fc6). Extract the template file into your working directory. This will be where your Unity file will be located. 
 
 Open Unity and click the _Open_ icon located near the top right side of the window. Select the _SGTemplate_ folder you extracted. The project should load into the Unity Editor. This might take some time as it is importing in all the template assets. If the scene is blank, or if the scene is named _Untitled Scene_ go to _File -> Open Scene_, navigate to the _Scenes_ folder and select _SGTemplate_ to open. If scene is blank, select 'fused 1.ply' file under Assets/Data directory, right-click and choose "Reimport". This will force the reimport of the missing file (don't worry if it takes 4+ minutes, it's expected). 
 
