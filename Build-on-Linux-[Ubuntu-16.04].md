@@ -273,11 +273,12 @@ $ sudo make install
 ```
 
 3. Run COLMAP
-If you run into issues/errors, close terminal and open a new window. Restarting may also be necessary.
+If you run into issues/errors, close terminal and open a new window. Restarting may also be necessary.  
+
 *Headless CLI mode*
 ```shell
 $ colmap -h
-```
+``` 
 *GUI Mode*
 ```shell
 $ colmap gui
