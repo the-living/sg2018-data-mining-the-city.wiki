@@ -17,7 +17,11 @@ Required software:
 ---
 
 ## Sparse Reconstruction [Automatic]
+<<<<<<< HEAD
 These steps produces a sparse point-cloud model and camera poses using _Structure-from-Motion_ algorithms. The script ```scripts\process_video.py``` handles the entire sequence -- settings for the work directory path, input source video file, and input source FIT file are found at the top of the script.  
+=======
+This step produces a sparse point-cloud model and camera poses using _Structure-from-Motion_ algorithms.```scripts\process_video.py``` handles the following steps -- settings for the work directory path, input source video file, and input source FIT file are found at the top of the script.
+>>>>>>> ca2833e715dd1d73814101e4083785d2e9ec934b
 
 With the exception of steps 1 & 8, all steps of the reconstruction can be done using the COLMAP GUI.
 
@@ -52,9 +56,9 @@ With the exception of steps 1 & 8, all steps of the reconstruction can be done u
 ## Post-Processing Sparse Models
 The sparse reconstruction process generates models in the following folders:
 ```
-model directory
--- sparse
----- 0
+model_directory/
+-- sparse/
+---- 0/
 ------ cameras.bin
 ------ images.bin
 ------ points3d.bin
@@ -95,5 +99,9 @@ Images from the reconstruction ```images``` folder are pre-processed to remove a
 2. __Multi-View Stereo__  
 Using the projected sparse points and images with matching features, COLMAP predicts the depth and normal for all pixels in the undistorted source images. This process occurs in two passes - the _photometric_ pass calculates this data per image, producing estimations for each pixel, and the second _geometric_ pass which cross-references the output across matched images, culling unreliable predictions and confirming depths and normals that correspond across multiple matched images.
 
+<<<<<<< HEAD
 3. __Fusion__  
 The per-pixel data from the _geometric_ stereo calculations is projected back into 3D space with color data from contributing images, and the results are fused into one dense point-cloud (in PLY format).
+=======
+[in-progress]
+>>>>>>> ca2833e715dd1d73814101e4083785d2e9ec934b

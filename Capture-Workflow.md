@@ -7,8 +7,6 @@ Contents:
 
 Required software:
 + [Garmin VIRB Edit](https://buy.garmin.com/en-US/US/p/573412)
-
-Optional software:
 + [FFMPEG](https://www.ffmpeg.org) : for extracting audio files
 + Python + [fitparse](https://github.com/dtcooper/python-fitparse) : for extracting full sensor FIT sensor data
 ---
@@ -80,4 +78,8 @@ your_reconstruction/
 ---- your_fit_file.fit
 ---- clip_times.txt
 ```
+<<<<<<< HEAD
 Note the start & end times (in seconds) you'd like to reconstruct in the ```clip_times.txt``` file.
+=======
+Note the start & end times (in seconds) you'd like to reconstruct in the ```clip_times.txt``` file.
+>>>>>>> ca2833e715dd1d73814101e4083785d2e9ec934b
