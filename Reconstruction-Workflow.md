@@ -53,18 +53,18 @@ With the exception of steps 1 & 8, all steps of the reconstruction can be done u
 ## Post-Processing Sparse Models
 The sparse reconstruction process generates models in the following folders:
 ```
-model_directory/
--- sparse/
----- 0/
+model_directory /
+-- sparse /
+---- 0 /
 ------ cameras.bin
 ------ images.bin
 ------ points3d.bin
--- sparse_aligned
----- 0
+-- sparse_aligned /
+---- 0 /
 ------ cameras.bin
 ------ images.bin
 ------ points3d.bin
--- sparse_ply
+-- sparse_ply /
 ---- sparse_aligned.ply
 ---- camera_tracks.json
 ---- camera_tracks.csv
